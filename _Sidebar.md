@@ -44,4 +44,4 @@ This workshop is divided into the following labs. It is recommended to proceed i
    - [Configuring Prometheus to scrape RHBK metrics](../tree/main/06-Observability-Stack/02-prometheus-config.md)    
    - [Integrating Splunk for log aggregation](../tree/main/06-Observability-Stack/03-splunk-config.md)    
    - [Configuring Alertmanager](../tree/main/06-Observability-Stack/04-alertmanager-config.md)
-   - [Importing and analyzing Grafana dashboards](../tree/main/06-Observability-Stack/05grafana-setup.md)    
+   - [Importing and analyzing Grafana dashboards](../tree/main/06-Observability-Stack/05-grafana-setup.md)    
