@@ -1,0 +1,36 @@
+# **RHBK Multi-Site SSO Workshop**
+
+This workshop provides a comprehensive, hands-on guide for deploying a production-grade, highly available (HA) **Red Hat Build of Keycloak (RHBK) Multi-Site Cluster**.
+
+The goal of this lab is to move beyond simple single-node deployments and demonstrate solutions for true enterprise-level Identity and Access Management (IAM) across geo-distributed sites.
+
+## **Getting Started**
+
+The lab is structured into sequential chapters. Start with the **README** for prerequisites and the initial setup.
+
+* **View Workshop Instructions:** The full step-by-step lab guide is in the repository's [**README.md**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/blob/main/README.md).  
+* **Project Roadmap:** See the long-term plan, including Ansible and OpenShift migrations, on the [**Workshop Roadmap**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/wiki/Workshop-Roadmap.md) page.  
+* **Lab Topology:** Find the full list of required VMs and IP addresses for both Path A and Path B on the [**Lab Topology**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/blob/main/01-Introduction/lab-topology.md) page.
+
+## **Core Architecture: Key Concepts**
+
+The architecture relies on several advanced concepts to achieve global high availability and zero downtime.
+
+| Concept | Description | Status in V1 (Milestone 1\) |
+| :---- | :---- | :---- |
+| **Multi-Site Deployment** | Three distinct sites (Site A, Site B, Site C), each running its own RHBK cluster and local load balancer. | **Implemented** |
+| **Cross-Site Cache Replication** | Uses Infinispan (or RHDG in future versions) **RELAY2** to ensure session and token data is replicated instantly between all sites. | **Implemented** |
+| **Active-Active Security** | A custom, automated PKI (Certificate Authority) setup ensures end-to-end TLS trust for all internal services (RHBK, HAProxy, Prometheus). | **Implemented** |
+| **GSLB Failover** | Simulation of Global Load Balancing to route users to the nearest *healthy* site. | **Implemented (Initial "Smart DNS" Architecture)** |
+
+## **Project Evolution and Milestones**
+
+This project is planned across several milestones, focused on continuous modernization:
+
+| Phase | Goal | Key Technologies |
+| :---- | :---- | :---- |
+| **Phase 1 (V1)** | **Baseline Functional Lab** | Manual VM Setup, Custom PKI, **Infinispan**, "Smart DNS" GSLB. |
+| **Phase 2 (V2)** | **Enterprise Automation** | **Ansible** Playbooks, **Red Hat Data Grid (RHDG)** Caching. |
+| **Phase 3 (V3)** | **Cloud-Native Hybrid** | **OpenShift**, **KubeVirt**, **MariaDB Galera (Active-Active)**. |
+
+For a detailed breakdown of each milestone, please see the [**Workshop Roadmap**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/wiki/Workshop-Roadmap.md) page.
