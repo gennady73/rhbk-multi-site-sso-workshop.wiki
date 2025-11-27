@@ -2,7 +2,13 @@
 
 This workshop provides a comprehensive, hands-on guide for deploying a production-grade, highly available (HA) **Red Hat Build of Keycloak (RHBK) Multi-Site Cluster**.
 
-The goal of this lab is to move beyond simple single-node deployments and demonstrate solutions for true enterprise-level Identity and Access Management (IAM) across geo-distributed sites.
+- This workshop is built as a direct continuation and modernization effort of the previous Keycloak demonstration repository: [Keycloak 7.6.x Demo](https://github.com/gennady73/keycloak-demo)
+
+- The current project evolves the architecture to RHBK v26.2.x, focusing specifically on advanced topics like certified cross-site replication, GSLB, and cloud-native migration paths.
+
+- The goal of this lab is to move beyond simple single-node deployments and demonstrate solutions for true enterprise-level Identity and Access Management (IAM) across geo-distributed sites.
+
+
 
 ## **Getting Started**
 
