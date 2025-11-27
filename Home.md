@@ -9,7 +9,7 @@ The goal of this lab is to move beyond simple single-node deployments and demons
 The lab is structured into sequential chapters. Start with the **README** for prerequisites and the initial setup.
 
 * **View Workshop Instructions:** The full step-by-step lab guide is in the repository's [**README.md**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/blob/main/README.md).  
-* **Project Roadmap:** See the long-term plan, including Ansible and OpenShift migrations, on the [**Workshop Roadmap**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/wiki/Workshop-Roadmap.md) page.  
+* **Project Roadmap:** See the long-term plan, including Ansible and OpenShift migrations, on the [**Workshop Roadmap**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/wiki/Workshop-Roadmap) page.  
 * **Lab Topology:** Find the full list of required VMs and IP addresses for both Path A and Path B on the [**Lab Topology**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/blob/main/01-Introduction/lab-topology.md) page.
 
 ## **Core Architecture: Key Concepts**
