@@ -6,10 +6,13 @@ This workshop provides a comprehensive, hands-on guide for deploying a Proof of 
 
 - The current project evolves the architecture to RHBK v26.2.x, in attempt to move beyond simple single-node deployments and demonstrate solutions for deployment of Single-Sign-On (SSO) service across distributed data-centers(sites).
 
+⚠️  
+
 ```
 DISCLAIMER: Community Proof of Concept (POC)
 
-This workshop guide is a work-in-progress and is intended strictly for educational and experimental purposes.   
+This workshop guide is a work-in-progress and is intended strictly for 
+educational and experimental purposes.   
 It is NOT a supported Red Hat product or official reference architecture.    
 DO NOT deploy this configuration into a Production environment.    
 All scripts and configurations are provided "as-is" for demonstration only. 
