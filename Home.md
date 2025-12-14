@@ -1,13 +1,20 @@
 # **RHBK Multi-Site SSO Workshop**
 
-This workshop provides a comprehensive, hands-on guide for deploying a Proof of Concept(POC), highly available (HA) **Red Hat Build of Keycloak (RHBK) Multi-Site Cluster**.
+This workshop provides a comprehensive, hands-on guide for deploying a Proof of Concept (POC), highly available (HA) **Red Hat Build of Keycloak (RHBK) Multi-Site Cluster**.
 
 - This workshop is built as a direct continuation and modernization effort of the previous Keycloak demonstration repository: [Keycloak 7.6.x Demo](https://github.com/gennady73/keycloak-demo)
 
-- The current project evolves the architecture to RHBK v26.2.x, focusing specifically on advanced topics like certified cross-site replication, GSLB, and cloud-native migration paths.
+- The current project evolves the architecture to RHBK v26.2.x, in attempt to move beyond simple single-node deployments and demonstrate solutions for deployment of Single-Sign-On (SSO) service across distributed data-centers(sites).
 
-- The goal of this lab is to move beyond simple single-node deployments and demonstrate solutions for true enterprise-level Identity and Access Management (IAM) across geo-distributed sites.
+```
+DISCLAIMER: Community Proof of Concept (POC)
 
+This workshop guide is a work-in-progress and is intended strictly for educational and experimental purposes.   
+It is NOT a supported Red Hat product or official reference architecture.    
+DO NOT deploy this configuration into a Production environment.    
+All scripts and configurations are provided "as-is" for demonstration only. 
+For production-grade support, please consult official Red Hat documentation and support channels.
+```
 
 
 ## **Getting Started**
