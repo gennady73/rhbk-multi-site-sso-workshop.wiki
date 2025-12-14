@@ -1,6 +1,6 @@
 # **RHBK Multi-Site SSO Workshop**
 
-This workshop provides a comprehensive, hands-on guide for deploying a production-grade, highly available (HA) **Red Hat Build of Keycloak (RHBK) Multi-Site Cluster**.
+This workshop provides a comprehensive, hands-on guide for deploying a Proof of Concept(POC), highly available (HA) **Red Hat Build of Keycloak (RHBK) Multi-Site Cluster**.
 
 - This workshop is built as a direct continuation and modernization effort of the previous Keycloak demonstration repository: [Keycloak 7.6.x Demo](https://github.com/gennady73/keycloak-demo)
 
