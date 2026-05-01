@@ -49,4 +49,4 @@ This project is planned across several milestones, focused on continuous moderni
 | **Phase 2 (V2)** | **Enterprise Automation** | **Ansible** Playbooks, **Red Hat Data Grid (RHDG)** Caching. |
 | **Phase 3 (V3)** | **Cloud-Native Hybrid** | **OpenShift**, **KubeVirt**, **MariaDB Galera (Active-Active)**. |
 
-For a detailed breakdown of each milestone, please see the [**Workshop Roadmap**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/wiki/Workshop-Roadmap.md) page.
+For a detailed breakdown of each milestone, please see the [**Workshop Roadmap**](https://github.com/gennady73/rhbk-multi-site-sso-workshop/wiki/Workshop-Roadmap) page.
